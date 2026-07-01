@@ -2,6 +2,17 @@
 
 Parametric EQ web app built with the Web Audio API.
 
+## Para Recruiters / Hiring Managers
+
+- Proyecto frontend tecnico orientado a audio en tiempo real con UX interactiva.
+- Evidencia de implementacion: DSP aplicado en navegador, visualizacion dinamica y control fino por banda.
+- Enfoque de ingenieria: rendimiento perceptual, configuracion exportable y flujo reproducible.
+- Stack: JavaScript, Web Audio API, Canvas/SVG, HTML, CSS.
+
+Contacto directo: WhatsApp +524341696576 (+52 434 169 6576)  
+Portfolio: https://www.vmdev.lat  
+GitHub: https://github.com/Tiggreee
+
 ## Features
 - Local file load via input and drag/drop
 - Stream URL playback via `<audio>`
