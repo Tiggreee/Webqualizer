@@ -9,7 +9,7 @@ Parametric EQ web app built with the Web Audio API.
 - Enfoque de ingenieria: rendimiento perceptual, configuracion exportable y flujo reproducible.
 - Stack: JavaScript, Web Audio API, Canvas/SVG, HTML, CSS.
 
-Contacto directo: WhatsApp +524341696576 (+52 434 169 6576)  
+Contacto directo: WhatsApp [+52 443 722 0983](https://wa.me/524437220983)  
 Portfolio: https://www.vmdev.lat  
 GitHub: https://github.com/Tiggreee
 
